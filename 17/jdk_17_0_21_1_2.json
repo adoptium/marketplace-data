@@ -2,7 +2,6 @@
   "releases" : [ {
     "release_link" : "https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1%2B2",
     "release_name" : "jdk-17.0.21.1+2",
-    "probe_957_marker" : "probe957-cc47de5a0092",
     "last_updated_timestamp" : "2026-11-18T20:39:00Z",
     "binaries" : [ {
       "os" : "linux",
@@ -11,7 +10,7 @@
       "jvm_impl" : "hotspot",
       "package" : {
         "name" : "OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz",
-        "link" : "http://93ymtz.dnslog.cn/probe957-cc47de5a0092/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz",
+        "link" : "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz",
         "sha256sum" : "0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4",
         "sha265sum" : "0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4",
         "sha256sum_link" : "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz.sha256.txt",
